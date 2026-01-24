@@ -1,23 +1,16 @@
-![R_Data_mining](https://socialify.git.ci/walidbosso/R_Data_mining/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
+![R_Data_mining](https://socialify.git.ci/R_Data_mining/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
 
 <p align="center">
-<a href="https://github.com/walidbosso/R_Data_mining">
-<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/> </a>
+<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
 </p>
+
 <div align="center">
-  
-  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=walidbosso&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/walidbosso/R_Data_mining)
 
-  <p align="center">
-<a href="https://github.com/walidbosso/R_Data_mining">
-<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fwalidbosso%2FR_Data_mining&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" /></a>
+<p align="center">
+<img src="https://api.visitorbadge.io/api/visitors?path=R_Data_mining&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" />
 </p>
 
-<a href="https://github.com/walidbosso/R_Data_mining">
-  <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
-  <a/>
-</a>
-
+<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
 
 <br/>
 
@@ -25,136 +18,70 @@
 
 </div>
 
+This project focuses on **knowledge extraction and data mining using RStudio**.  
+It explores data analysis techniques on the **Zoo dataset**, aiming to extract meaningful insights using classical data mining and machine learning approaches.
 
+## Techniques Covered
 
+- Association Rules  
+- Hierarchical Agglomerative Clustering (HAC)  
+- K-means Clustering  
+- Decision Trees  
 
-This project focuses on understanding knowledge extraction methods using RStudio. Data exploration and analysis are crucial steps in any machine learning project. In this task, we work with the Zoo database, containing information about various animals in a zoo. The objective is to extract knowledge from this data using different techniques, including:
+## Topics
 
-- Association Rules
-- Hierarchical Agglomerative Clustering (HAC)
-- K-means Clustering
-- Decision Trees
-
-## Topics Covered
-
-- Data Science
-- Data Mining
-- Clustering
-- Data Visualization
-- Data Analysis
-- K-means
-- Decision Trees
-- Association Rules
-- Hierarchical Clustering
-- R Programming
-- R Studio
+- Data Science  
+- Data Mining  
+- Clustering  
+- Data Visualization  
+- Data Analysis  
+- K-means  
+- Decision Trees  
+- Association Rules  
+- Hierarchical Clustering  
+- R Programming  
+- RStudio  
 
 ## How to Use
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/walidbosso/R_Data_mining.git
-   ```
-
-2. Explore the individual project files (`1-Exportation_Arbre_Clustering.R` and `2-AR.R`) for code and resources.
-
-3. Make sure you have RStudio installed and configured.
-
-4. Run the R scripts within your RStudio environment.
+1. Clone the repository  
+2. Open the project in **RStudio**  
+3. Explore the R scripts:
+   - `1-Exportation_Arbre_Clustering.R`
+   - `2-AR.R`
+4. Run the scripts to analyze the dataset and visualize results  
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-
+This project is licensed under the **MIT License**.  
+See the `LICENSE` file for more details.
 
 ## Contributing
 
-If you'd like to contribute to the project, please follow these steps:
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature`).
-3. Commit your changes (`git commit -m 'Add some feature'`).
-4. Push to the branch (`git push origin feature/your-feature`).
-5. Open a pull request.
+1. Fork the repository  
+2. Create a new branch (`git checkout -b feature/your-feature`)  
+3. Commit your changes  
+4. Push to the branch  
+5. Open a pull request  
 
 ## Issues
 
-If you encounter any issues or have suggestions, please open an issue on the [Issues](https://github.com/walidbosso/R_Data_mining/issues) page.
+If you encounter any issues or have suggestions, feel free to open an issue.
 
-Thank you for exploring the R Data Mining project! 🚀
+Thank you for exploring the R Data Mining project 🚀
 
 <div align="center">
-  
+
 ----------------------
-> >  <br/> &copy; *by Walid BOUSSOU*   🇲🇦 😄 <br/>  
+<br/> &copy; *by Priyanshu Singh* 😄 <br/>
 ----------------------
 
-<details>
-
-<summary>👏 Thanks for the support </summary>
-
-## Stargazers
-
-
-<div align="center">
-
-[![Stargazers repo roster for @walidbosso/R_Data_mining](http://reporoster.com/stars/dark/walidbosso/R_Data_mining)](https://github.com/walidbosso/R_Data_mining/stargazers)
-
-
-
 </div>
 
-## Forkers
-
-<div align="center" >
-
-[![Forkers repo roster for @walidbosso/R_Data_mining](http://reporoster.com/forks/dark/walidbosso/R_Data_mining)](https://github.com/walidbosso/R_Data_mining/network/members)
-
-</div>
-
-## Contributors
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://contrib.rocks/image?repo=walidbosso/R_Data_mining"/>
-</a>
-
-
-<br/></details><br/>
-
-<div align="center">
-
-
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/walidbosso/R_Data_mining?style=social)
-
-</div>
-<div align="center">
-
-![GitHub License](https://img.shields.io/github/license/walidbosso/R_Data_mining?style=social)
-
- <p align="center">
-<a href="https://www.buymeacoffee.com/walidbosso"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=walidbosso&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=ffffff&coffee_colour=FFDF00" title="☕ This will motivate me to continue on creating more open source codes "/></a>
-</p>
-
-
-</div>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
-</a>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
-</a>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
-</a>
+---
 
 𝚂𝚑𝚘𝚠 𝚜𝚘𝚖𝚎 💙 𝚋𝚢 𝚜𝚝𝚊𝚛𝚛𝚒𝚗𝚐 ⭐ 𝚝𝚑𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚢!
 
-<br/>
-
-
-<p align="center"><a href="#"><img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" alt="Back to top" height="20"/></a></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" height="20"/>
+</p>
